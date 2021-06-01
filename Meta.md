@@ -7,20 +7,25 @@
 * Verwijder profiel v
 
 # Topics
-Philip
+Philip: Image compression and minifying
 
-Kiara (inloggen en met sessies werken)
+Kiara: Sessions
 
-Muhammet
+Muhammet: Passport
 
-Asa (updaten uitwerken voor eigen project)
+Asa: Node-mailer
 
 # Git strategie 
-We gebruiken issues als to do list. 
+We gaan issues gebruiken om de taken van ons project te definiëren. In issues kan je checklists maken dus is het perfect om features of taken los op te delen in een kleiner stappenplan. 
+
+Verder gaan we in branches werken. Voor elk onderdeel/feature gaan we in losse branches werken met functionele naamgeving zodat geen van het werk elkaar in de weg zit en het duidelijk is waar welke branch voor is. 
+
+Pull requests:
+
 
 # Codeplan
-Als team hebben wij afgesproken om te coderen in het engels en gebruikt te maken van camelCase. 
+Als team hebben wij afgesproken om te coderen in het engels en gebruikt te maken van camelCase. Ook hebben we allemaal Prettier geïnstalleerd en gebruiken we dezelfde config zodat de codestyle over hetzelfde is.
 
-# Formatters
-* Pretiër
-* ESlint
+ESLint:
+xxxxxxxxxxxxxxxxxxxxxxxxxx
+
