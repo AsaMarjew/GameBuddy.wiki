@@ -11,7 +11,8 @@ Philip: Image compression and minifying
 
 Kiara: Sessions
 
-Muhammet: Passport
+Muhammet: Fetch a public external API from the server and render that data
+
 
 Asa: Node-mailer
 
