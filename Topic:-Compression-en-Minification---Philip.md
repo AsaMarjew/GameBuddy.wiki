@@ -15,3 +15,4 @@ Minification is vergelijkbaar met compressie, maar niet helemaal hetzelfde omdat
 
 ## Bronnen
 Minification (programming). (2021, 7 mei). In Wikipedia. https://en.wikipedia.org/wiki/Minification_(programming)
+Fengyuan, C. (2018). Compressor.js. Github. https://fengyuanchen.github.io/compressorjs/
