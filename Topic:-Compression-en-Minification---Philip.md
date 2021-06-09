@@ -18,3 +18,4 @@ Minification is vergelijkbaar met compressie, maar niet helemaal hetzelfde omdat
 - Fengyuan, C. (2018). Compressor.js. Github. https://fengyuanchen.github.io/compressorjs/
 - CWL, D. (2021, 6 januari). npm: browser-image-compression. Npm. https://www.npmjs.com/package/browser-image-compression
 - Leo Isikdogan. (2018, 1 augustus). How Image Compression Works [Video]. YouTube. https://www.youtube.com/watch?v=Ba89cI9eIg8&ab_channel=LeoIsikdogan
+- Codú Community. (2020, 1 juli). Compress Images Before Uploading for Performance | JavaScript [Video]. YouTube. https://www.youtube.com/watch?v=bXf_UdyDzSA&ab_channel=Cod%C3%BACommunity
