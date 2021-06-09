@@ -8,6 +8,8 @@ Inmiddels is image compression zeer geanvanceerd. Er zijn verscheidene ingewikke
 
 Deze libraries werken goed, na de demo te hebben geprobeerd en zijn dus ook goede keuzes voor het project. Ik vind image compressie interessant en wil zelf gaan kijken wat ik kan doen om filesize kleiner te maken, deze libraries nemen dat juist uit handen. Ik vind dat dit te verantwoorden valt voor GameBuddy omdat er niet veel media geüpload en geladen wordt op pagina's. Het is niet erg dat images niet zo optimaal compressed zijn als ze hadden kunnen zijn omdat dit qua performance niet zo hard nodig is als webapps waar media een grotere rol speelt.
 
+### Aanpak
+De makkelijkste manier om de bestandsgrootte van een afbeelding kleiner te maken is om het aantal pixels te verminderen. Ik ga een stuk code schrijven die het aantal pixels verminderd naar de grootte van de profielfoto's en kijken wat de compressieratio is.      
  
 
 ## Minification
