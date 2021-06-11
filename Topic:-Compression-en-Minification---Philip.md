@@ -21,7 +21,19 @@ JPEG is een bestandstype dat compressie uitvoert op afbeeldingen. Het werkt in z
 6. Run-length Encoding
 7. Huffman Coding
 
-Om dit proces oppervlakkig in vogelvlucht uit te leggen: In stap 1 worden de color values van de afbeelding van RGB naar YCbCr geconverteerd. In RGB heb je 3 kanalen die de kleur bepalen. YCbCr heeft een kanaal voor de licht intensiteit en twee voor de kleurwaardes. Omdat het menselijk oog gevoeliger is voor verschil in felheid dan verschil in kleur worden in stap 2 de twee kleuren kanalen ingekort om ruimte te besparen. Stap 3 gebruikt het feit dat mensen kleine dingen sneller over het oog zien dan grote dingen. De afbeelding wordt in 64 blokjes ingedeeld, deze blokjes worden vervolgens vergeleken met 64 frequentie patronen. De brightness waarden van deze blokjes woren geconverteerd naar frequentie waarden. Zo kom je met een nieuwe set data waar lage waarden minder goed zichtbaar zijn en hoge waarden beter zichtbaar. In stap 4 worden deze minder zichtbare waarden vervolgens door grotere constanten gedeeld en naar helen afgerond dan de beter zichtbaren waarden, waardoor de minder zichtbare delen van de afbeelding meer gecomprimeerd worden. Na het kwantiseren van deze blokjes blijver er veel nullen over. Dit kan efficiënter opgeslagen worden door de nullen zoveel mogelijk te groeperen. In stap 5 wordt gedaan door het schema van de 8x8 pixels op een zig zag manier op te slaan in plaats van links naar recht. Met stap 6 wordt deze nieuwe string van getallen op een efficiëntere manier geschreven. In plaats van getallen die meerdere keren achter elkaar komen allemaal uit te schrijven wordt het aantal opgeschreven met de waarde van het getal. Dus in plaats van 18 nullen op te schrijven krijg je (18, 0). In stap 7 wordt Entropy Coding toegepast, dit is een manier van getallen in bits opschrijven waar vaker voorkomende getallen in minder bits worden opgeschreven en minder voorkomende getallen in meer bits, waardoor je over een enorme string efficiënter opslaat.
+In stap 1 worden de color values van de afbeelding van RGB naar YCbCr geconverteerd. In RGB heb je 3 kanalen die de kleur bepalen. YCbCr heeft een kanaal voor de licht intensiteit en twee voor de kleurwaardes. 
+
+Omdat het menselijk oog gevoeliger is voor verschil in felheid dan verschil in kleur worden in stap 2 de twee kleuren kanalen ingekort om ruimte te besparen. 
+
+Stap 3 gebruikt het feit dat mensen kleine dingen sneller over het oog zien dan grote dingen. De afbeelding wordt in 64 blokjes ingedeeld, deze blokjes worden vervolgens vergeleken met 64 frequentie patronen. De brightness waarden van deze blokjes woren geconverteerd naar frequentie waarden. Zo kom je met een nieuwe set data waar lage waarden minder goed zichtbaar zijn en hoge waarden beter zichtbaar. 
+
+In stap 4 worden deze minder zichtbare waarden vervolgens door grotere constanten gedeeld en naar helen afgerond dan de beter zichtbare waarden, waardoor de minder zichtbare delen van de afbeelding meer gecomprimeerd worden. 
+
+Na het kwantiseren van deze blokjes blijver er veel nullen over. De string kan efficiënter gestructureerd worden door de nullen zoveel mogelijk te groeperen. In stap 5 wordt gedaan door het schema van de 8x8 pixels op een zig zag manier op te slaan, in plaats van links naar recht. 
+
+Met stap 6 wordt deze nieuwe string van getallen op een efficiëntere manier geschreven. In plaats van getallen die meerdere keren achter elkaar komen allemaal uit te schrijven wordt het aantal opgeschreven met de waarde van het getal. Dus in plaats van 18 nullen op te schrijven krijg je (18, 0). 
+
+In stap 7 wordt Entropy Coding toegepast, dit is een manier van getallen in bits opschrijven waar vaker voorkomende getallen in minder bits worden opgeschreven en minder voorkomende getallen in meer bits, waardoor je over een enorme string efficiënter opslaat.
 
 
 ## Minification
