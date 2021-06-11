@@ -9,11 +9,20 @@ Inmiddels is image compression zeer geanvanceerd. Er zijn verscheidene ingewikke
 Deze libraries werken goed, na de demo te hebben geprobeerd, en zijn dus ook goede keuzes voor het project. Echter vind ik image compressie interessant en wil liever zelf gaan kijken wat ik kan doen om filesize kleiner te maken in plaats van deze libraries te gebuiken. Documentatie van libraries lezen ga ik nog vaak genoeg doen dus hier leer ik meer van. 
 
 ### Aanpak
-Er zijn twee makkelijke manieren van compressie voor images. De eerste is het aantal pixels omlaag halen en de tweede is converteren naar .JPEG. De eerste stap is de geüploade image pakken, een nieuwe image aanmaken waar je de width en height van verkleind, vervolgens zorg je dat de src een jpeg heeft in plaats van een ander bestandsnaam, deze nieuwe src kan de db in.
+Er zijn twee makkelijke manieren van afbeelding compressie. De eerste is het aantal pixels omlaag halen en de tweede is converteren naar .JPEG. De eerste stap is de geüploade afbeelding pakken, een nieuwe image aanmaken waar je de width en height van verkleind, vervolgens deze nieuwe afbeelding naar JPEG converteren zodat je deze kleinere en gecomprimeerde afbeelding in de database kan stoppen.
 
 ### JPEG
-JPEG is een bestandstype dat compressie uitvoert op afbeeldingen.    
- 
+JPEG is een bestandstype dat compressie uitvoert op afbeeldingen. Het werkt in zeven stappen: 
+1. Color Space Conversion
+2. Chroma Subsampling
+3. Discrete Cosine Transform
+4. Quantization
+5. Zig-Zag arrangement
+6. Run-length Encoding
+7. Huffman Coding
+
+Om dit proces oppervlakkig in vogelvlucht uit te leggen: In stap 1 worden de color values van de afbeelding van RGB naar YCbCr geconverteerd. In RGB heb je 3 kanalen die de kleur bepalen. YCbCr heeft een kanaal voor de licht intensiteit en twee voor de kleurwaardes. Omdat het menselijk oog gevoeliger is voor verschil in felheid dan verschil in kleur worden in stap 2 de twee kleuren kanalen ingekort om ruimte te besparen. Stap 3 gebruikt het feit dat mensen kleine dingen sneller over het oog zien dan grote dingen. De afbeelding wordt in 64 blokjes ingedeeld, deze blokjes worden vervolgens vergeleken met 64 frequentie patronen. De brightness waarden van deze blokjes woren geconverteerd naar frequentie waarden. Zo kom je met een nieuwe set data waar lage waarden minder goed zichtbaar zijn en hoge waarden beter zichtbaar. In stap 4 worden deze minder zichtbare waarden vervolgens door grotere constanten gedeeld en naar helen afgerond dan de beter zichtbaren waarden, waardoor de minder zichtbare delen van de afbeelding meer gecomprimeerd worden. Na het kwantiseren van deze blokjes blijver er veel nullen over. Dit kan efficiënter opgeslagen worden door de nullen zoveel mogelijk te groeperen. In stap 5 wordt gedaan door het schema van de 8x8 pixels op een zig zag manier op te slaan in plaats van links naar recht. Met stap 6 wordt deze nieuwe string van getallen op een efficiëntere manier geschreven. In plaats van getallen die meerdere keren achter elkaar komen allemaal uit te schrijven wordt het aantal opgeschreven met de waarde van het getal. Dus in plaats van 18 nullen op te schrijven krijg je (18, 0). In stap 7 wordt Entropy Coding toegepast, dit is een manier van getallen in bits opschrijven waar vaker voorkomende getallen in minder bits worden opgeschreven en minder voorkomende getallen in meer bits, waardoor je over een enorme string efficiënter opslaat.
+
 
 ## Minification
 Minification is vergelijkbaar met compressie, maar niet helemaal hetzelfde omdat bij minification geen extra stap, zoals decompression, nodig is om hetzelfde resultaat als de originele versie te krijgen. Minification is het verwijderen van alle onnodige karakters in code zonder de functionaliteit te veranderen. Dit zijn dingen als whitespaces, new lines en comments, maar ook code herschrijven in shorthand. Met minification is de bestandsgrootte van de code kleiner, waardoor gebruikers het sneller kunnen laden in hun browser.
