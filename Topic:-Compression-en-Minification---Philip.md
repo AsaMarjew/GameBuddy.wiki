@@ -29,11 +29,11 @@ Stap 3 komt voort uit het feit dat mensen kleine dingen sneller over het oog zie
 
 In stap 4 worden deze minder zichtbare waarden vervolgens door grotere constanten gedeeld en naar helen afgerond dan de beter zichtbare waarden, waardoor de minder zichtbare delen van de afbeelding meer gecomprimeerd worden. 
 
-Na het kwantiseren van deze blokjes blijven er veel nullen over. De string kan efficiënter gestructureerd worden door de nullen zoveel mogelijk te groeperen. In stap 5 wordt gedaan door het schema van de 8x8 pixels op een zig zag manier op te slaan, in plaats van links naar recht. 
+Na het kwantiseren van deze blokjes blijven er veel nullen over. De string kan efficiënter gestructureerd worden door de nullen zoveel mogelijk te groeperen. In stap 5 wordt dat gedaan door het schema van de 8x8 pixels op een zig zag manier op te slaan, in plaats van links naar recht. 
 
 Met stap 6 wordt deze nieuwe string van getallen op een efficiëntere manier geschreven. In plaats van getallen die meerdere keren achter elkaar komen allemaal uit te schrijven wordt het aantal opgeschreven met de waarde van het getal. Dus in plaats van 18 nullen op te schrijven krijg je (18, 0). 
 
-In stap 7 wordt Entropy Coding toegepast, dit is een manier van getallen in bits opschrijven waar vaker voorkomende getallen in minder bits worden opgeschreven en minder voorkomende getallen in meer bits, waardoor je over een enorme string efficiënter opslaat.
+In stap 7 wordt Huffman Coding toegepast, dit is een manier van getallen in bits opschrijven waar vaker voorkomende getallen in minder bits worden opgeschreven en minder voorkomende getallen in meer bits, waardoor je over een enorme string efficiënter opslaat.
 
 
 ## Minification
