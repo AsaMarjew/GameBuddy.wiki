@@ -15,10 +15,11 @@ await fetch(
     .then((res) => res.json())
     .then((json) => {
 ```
+<br/>
 
-## Data in HTML displayen
+# Data displayen
 Nadat de bovenstaande stappen uitgevoerd zijn, kan je de data renderen. Je maakt bijvoorbeeld een variabel aan en daarin definieer je de data. Bijvoorbeeld `const naam = json.data[0].item.name;`. In dit voorbeeld krijgen we de naam uit het eerste item van de API. Om dit vervolgens te displayen in HTML sturen we de variabel mee met EJS naar de pagina met `res.render`. Als je in de HTML bestand met EJS `<%= naam %>` zou schrijven, zou de naam uit de API in HTML gedisplayd worden.
-
+<br/><br/>
 
 
 
