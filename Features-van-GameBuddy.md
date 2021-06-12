@@ -4,3 +4,6 @@ Na het verwijderen kom je op een meldingspagina waar de gebruiker de keuze kan m
 
 # Feature wijzigen
 De feature wijzigen wijzigt een bestaand account. Door middel van de e-mail wordt een bestaand document uit de database opgehaald en aan de hand daarvan worden de bestaande gegevens in het document vervangen voor de nieuwe gegevens. Het document wordt opgehaald door middel van de e-mail, dus dit kan niet gewijzigd worden. Nadat de gebruiker bevestigd heeft door middel van op de knop te drukken worden de nieuwe gegevens naar de database gestuurd. 
+
+# Feature Filteren
+Met filteren worden gebruikers gefilterd op de console soort. Gebruikers melden zich aan op GameBuddy en tijdens de registratie wordt gevraagd op wat voor soort console de gebruiker gamed. Dat kan zijn PC, PlaysStation 5, XBOX One, etc. De gebruiker klikt bij de dashboard rechtsboven in op het filter icoontje en vervolgens verschijnt er een filter formulier met een dropdown met de verschillende soorten consoles. De gebruiker kiest een console en klikt op het knop 'Filteren'. Vervolgens wordt er een nieuwe variabel aangemaakt met de waarde van de console die de gebruiker heeft geselecteerd. Daarna wordt er een Query aangemaakt met die variabel erin. Daarna wordt de Query met de `.find` functie gekoppeld en wordt er in de database gezocht. De resultaten worden in een array gezet en gerenderd. 
