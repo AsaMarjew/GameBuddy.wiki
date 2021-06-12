@@ -1,8 +1,11 @@
 # API
 API staat voor Application Programming Interface. Api is een software-interface dat een connectie tussen twee verschillende applicaties mogelijk maakt. Een voorbeeld hiervan is een boodschapper die een verzoek indient bij een provider. Vervolgens wordt het antwoord terug gekoppeld.
 
-# Fetch API
+# Fetch
+Met de Fetch() methode worden bestanden/API's opgeroepen en wordt de inhoud gedisplayd. Fetch is gebaseerd op async en await methodes. De Fetch methode heeft één verplichte argument nodig, het pad naar de bron die je wilt ophalen. Bijvoorbeeld de URL van de API. Zodra een Response is opgehaald, zijn er een aantal methoden beschikbaar de inhoud te displayen.
 
+# JSON
+Met JSON wordt de data uit de API gerenderd. Wanneer de API is gefetcht wordt de .then functie gebruikt. Met de .then functie 
 
 
 
