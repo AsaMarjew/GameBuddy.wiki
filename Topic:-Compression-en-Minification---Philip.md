@@ -21,7 +21,7 @@ JPEG is een bestandstype dat compressie uitvoert op afbeeldingen. Het werkt in z
 6. Run-length Encoding
 7. Huffman Coding
 
-In stap 1 worden de color values van de afbeelding van RGB naar YCbCr geconverteerd. In RGB heb je 3 kanalen die de kleur bepalen. YCbCr heeft een kanaal voor de licht intensiteit en twee voor de kleurwaardes. 
+In stap 1 worden de color values van de afbeelding van RGB naar YCbCr geconverteerd. In RGB heb je 3 kanalen die de kleur bepalen. YCbCr heeft één kanaal voor de licht intensiteit en twee voor de kleurwaarden. 
 
 Omdat het menselijk oog gevoeliger is voor verschil in felheid dan verschil in kleur worden in stap 2 de twee kleuren kanalen ingekort om ruimte te besparen. 
 
@@ -31,7 +31,7 @@ In stap 4 worden deze minder zichtbare waarden vervolgens door grotere constante
 
 Na het kwantiseren van deze blokjes blijven er veel nullen over. De string kan efficiënter gestructureerd worden door de nullen zoveel mogelijk te groeperen. In stap 5 wordt dat gedaan door het schema van de 8x8 pixels op een zig zag manier op te slaan, in plaats van links naar recht. 
 
-Met stap 6 wordt deze nieuwe string van getallen op een efficiëntere manier geschreven. In plaats van getallen die meerdere keren achter elkaar komen allemaal uit te schrijven wordt het aantal opgeschreven met de waarde van het getal. Dus in plaats van 18 nullen op te schrijven krijg je (18, 0). 
+Met stap 6 wordt deze nieuwe string van getallen op een efficiëntere manier geschreven doormiddel van Run-Length Coding. In plaats van getallen die meerdere keren achter elkaar komen allemaal uit te schrijven wordt het aantal opgeschreven met de waarde van het getal. Dus in plaats van 18 nullen op te schrijven krijg je (18, 0). 
 
 In stap 7 wordt Huffman Coding toegepast, dit is een manier van getallen in bits opschrijven waar vaker voorkomende getallen in minder bits worden opgeschreven en minder voorkomende getallen in meer bits, waardoor je over een enorme string efficiënter opslaat.
 
@@ -45,3 +45,4 @@ Minification is vergelijkbaar met compressie, maar niet helemaal hetzelfde omdat
 - CWL, D. (2021, 6 januari). npm: browser-image-compression. Npm. https://www.npmjs.com/package/browser-image-compression
 - Leo Isikdogan. (2018, 1 augustus). How Image Compression Works [Video]. YouTube. https://www.youtube.com/watch?v=Ba89cI9eIg8&ab_channel=LeoIsikdogan
 - Codú Community. (2020, 1 juli). Compress Images Before Uploading for Performance | JavaScript [Video]. YouTube. https://www.youtube.com/watch?v=bXf_UdyDzSA&ab_channel=Cod%C3%BACommunity
+- Detect when a user chooses a file using a file input. (2010, 10 juli). Stack Overflow. https://stackoverflow.com/questions/3218828/detect-when-a-user-chooses-a-file-using-a-file-input
