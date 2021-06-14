@@ -1,3 +1,5 @@
+_Auteur: Philip van Egmond_
+
 # Compression en Minification
 
 ## Compression
