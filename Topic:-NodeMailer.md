@@ -1,3 +1,5 @@
+_Auteur: Asa Marjew_
+
 # Algemeen
 Nodemailer is een module van Node.js wat het verzenden van e-mails vanuit de server mogelijk maakt. Op deze manier kunnen gebruikers of andere betrokkenen een bericht krijgen wanneer er bijvoorbeeld iets gewijzigd is in hun account.
 
