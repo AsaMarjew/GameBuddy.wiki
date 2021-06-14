@@ -1,3 +1,5 @@
+_Auteur: Muhammet Kömür_
+
 # API
 API staat voor Application Programming Interface. Api is een software-interface dat een connectie tussen twee verschillende applicaties mogelijk maakt. Een voorbeeld hiervan is een boodschapper die een verzoek indient bij een provider. Vervolgens wordt het antwoord terug gekoppeld.
 <br/>
