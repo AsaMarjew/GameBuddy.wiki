@@ -1,3 +1,7 @@
+# Feature aanmelden
+
+# Feature inloggen
+
 # Feature verwijderen
 Met de feature verwijderen kunnen bestaande account verwijderd worden. Dit wordt gedaan door het zoeken naar een e-mail, deze dient ingevoerd te worden wanneer je op de verwijder pagina komt. Wanneer de e-mail is ingevuld wordt gekeken of de e-mail te vinden is in een bestaand document in de database. Wanneer dit het geval is wordt het document van het e-mailadres met alle bijbehorende gegevens verwijderd. Wanneer er meerdere documenten zijn met hetzelfde e-mail, worden al deze documenten verwijderd. 
 Na het verwijderen kom je op een meldingspagina waar de gebruiker de keuze kan maken om een nieuw account aan kom maken of kan navigeren naar de zoeken tussen bestaande oproepen.
