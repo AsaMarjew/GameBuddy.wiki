@@ -38,6 +38,69 @@ Een cookie is een klein stukje informatie van een website dat is opgeslagen in d
 Het verschil tussen een session en een cookie is dat sessionID uniek zijn elke keer een gebruiker een website bezoekt, waar een cookie uniek is aan een bepaalde bezoeker.
 
 ## Hoe hebben wij sessies toegepast?
+Wij hebben sessions gebruikt voor een login authenticatie systeem. Wanneer een gebruiker inlogt, wordt er een sessionID aan gelinkt en dit zorgt ervoor dat de gebruiker meer functionaliteiten kan gebruiken binnen onze applicatie.
+```js
+//login with session  (deze code heb ik van Anna Boomsma's github - link onderin)
+app.post('/inloggen', (req, res) => {
+  const client = new MongoClient(uri, {
+    useUnifiedTopology: true,
+    useNewUrlParser: true,
+  });
+  client.connect((err, db) => {
+    let gebruikers = db.db('TechTeam').collection('gebruikers');
+    const email = req.body.emailInloggen;
+    const password = req.body.wachtwoordInloggen;
+
+    if (email && password) {
+      gebruikers.findOne(
+        {
+          email: email,
+          wachtwoord: password,
+        },
+        (err, data) => {
+          if (err) {
+            next(err);
+          } else {
+            req.session.userId = data; // koppelen van data aan sessionID
+            res.redirect('/dashboard');
+          }
+        }
+      );
+    }
+  });
+});
+```
+#### Routing
+Wanneer een gebruiker is ingelogt, wordt die doorgestuurd naar het dashboard, waar alle gegevens van die persoon staan. Dit wordt gedaan met `req.session`
+```js
+//render dashboard
+app.get('/dashboard', (req, res) => {
+  const client = new MongoClient(uri, {
+    useUnifiedTopology: true,
+    useNewUrlParser: true,
+  });
+  let { userId } = req.session;
+  if (!userId) {
+    res.redirect('inloggen');
+  } else {
+    client.connect((err, db) => {
+      if (err) throw err;
+
+      db.db('TechTeam')
+        .collection('gebruikers')
+        .findOne({ naam: req.session.naam })
+        .then(() => {
+          res.render('dashboard', { gebruikersLijst: req.session.userId });
+          console.log(req.session.userId);
+          db.close();
+        });
+    });
+  }
+});
+```
+
+
+### Destroy session
 -- maak ik af wanneer alles gemerged is --
 
 ## Bronnen
