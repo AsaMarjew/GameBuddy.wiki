@@ -101,7 +101,7 @@ app.get('/dashboard', (req, res) => {
 
 
 ### Destroy session
--- maak ik af wanneer alles gemerged is --
+Je kan een sessie 'vernietigen', of ook wel, de gebruiker uitloggen. Dit doe je met `req.session.destroy`
 
 ## Bronnen
 Hazelcast. (2019, 2 oktober). How Do Web Sessions Work? Geraadpleegd op 15 juni 2021, van https://hazelcast.com/glossary/web-session/    
