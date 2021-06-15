@@ -33,6 +33,10 @@ transporter.sendMail(mailOptions, function(error, info){
   }
 });
 ```
+
+# Alternatieve
+
+
 # Bronvermelding
 * Rachel, T. B. (2021, 29 april). How to Use Nodemailer to Send Emails from Your Node.js Server. FreeCodeCamp.Org. https://www.freecodecamp.org/news/use-nodemailer-to-send-emails-from-your-node-js-server/
 * Reinman, A. (z.d.). Usage :: Nodemailer. NodeMailer. Geraadpleegd op 11 juni 2021, van https://nodemailer.com/usage/
