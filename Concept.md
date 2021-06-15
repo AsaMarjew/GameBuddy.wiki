@@ -8,4 +8,10 @@ Een aantal functionalieten zijn hier boven beschreven. Zoals het gegistreren van
 
 Wanneer een gebruiker op de home pagina aankomt dient deze in te loggen of te registreren. Door middel van te registreren wordt er een persoonlijk account gemaakt, waar gegevens als: naam, leeftijd, email, telefoonnummer, console, een korte introductie, een profielfoto en favoriete 4 games die de gebruiker speelt worden opgeslagen. Wanneer de gebruiker op aanmelden drukt worden deze gegevens omgezet in een kaart die te zien is in de persoonlijke dashboard van de gebruiker en ook in de openbare oproepen pagina. De gebruiker heeft altijd de mogelijkheid om zijn of haar pagina te wijzigen of zelfs geheel te verwijderen. Wanneer dit het geval is zal er een bericht gestuurd worden naar het opgegeven email-adres. 
 
-Op de oproepen pagina worden alle oproepen voor een game maatje getoond. Hier kan de gebruiker oproepen van andere gamers als favoriet aangeven door op het hartje te drukken. Deze gebruiker staat nu in jouw favorieten lijst.
+Op de oproepen pagina worden alle oproepen voor een game maatje getoond. Hier kan de gebruiker oproepen van andere gamers als favoriet aangeven door op het hartje te drukken. Deze gebruiker staat nu in zijn favorieten lijst. Via de navigatie balk kan er genavigeerd worden naar de favorieten lijst, waar het mogelijk is om favorieten te verwijderen. 
+
+Op het moment is er een event aan de gang waar gebruikers met een account bundels kunnen claimen van Fortnite. Het event wordt getoond op de home pagina rechts boven in, door hierop te drukken kom je op de Fortnite bundle pagina. 
+
+Nog niet helemaal duidelijk hoe het werkt? Kijk dan naar de Hoe werkt het pagina te vinden vanuit het home scherm. Hier is algemene informatie te vinden over GameBuddy.
+
+Veel game plezier!
