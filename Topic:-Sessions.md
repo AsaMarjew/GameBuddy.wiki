@@ -38,3 +38,8 @@ Een cookie is een klein stukje informatie van een website dat is opgeslagen in d
 Het verschil tussen een session en een cookie is dat sessionID uniek zijn elke keer een gebruiker een website bezoekt, waar een cookie uniek is aan een bepaalde bezoeker.
 
 ## Hoe hebben wij sessies toegepast?
+-- maak ik af wanneer alles gemerged is --
+
+## Bronnen
+Hazelcast. (2019, 2 oktober). How Do Web Sessions Work? Geraadpleegd op 15 juni 2021, van https://hazelcast.com/glossary/web-session/    
+Boomsma, A. (z.d.). Annaboomsma/datingAppFeature. Geraadpleegd op 15 juni 2021, van https://github.com/annaboomsma/datingAppFeature/blob/master/server.js
