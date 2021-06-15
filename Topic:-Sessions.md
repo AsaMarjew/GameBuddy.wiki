@@ -9,5 +9,32 @@ Op de illustratie zie je dat wanneer de gebruiker inlogt, er 'achter de schermen
 
 
 ## Hoe gebruik je sessies in Express?
+Om sessions te gebruiken binnen een Express applicatie, zou je een NPM package moeten installeren, zoals [Express-session](https://www.npmjs.com/package/express-session). Op de website van NPM staat hoe je dit in je project kan gebruiken, hieronder een kort stappenplan:
+
+#### Installeer package
+```
+npm install express-session
+```
+#### require package in app.js 
+```js
+const session = require('express-session')
+
+```
+
+#### Roep middleware aan om te kunnen gebruiken
+```js 
+app.use(session({
+  secret: 'keyboard cat',
+  resave: false,
+  saveUninitialized: true,
+  cookie: { secure: true }
+}))
+```
+Er zijn meerdere verschillende properties die je kunt toepassen maar die zal ik hier niet behandelen.
+
+### Cookies
+Je ziet in de code hierboven dat er gebruik gemaakt wordt van een cookie, alleen wat houdt dit precies in? 
+Een cookie is een klein stukje informatie van een website dat is opgeslagen in de browser om de website te helpen met het tracken van de bezoeker's activiteit.
+Het verschil tussen een session en een cookie is dat sessionID uniek zijn elke keer een gebruiker een website bezoekt, waar een cookie uniek is aan een bepaalde bezoeker.
 
 ## Hoe hebben wij sessies toegepast?
