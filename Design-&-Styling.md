@@ -1,5 +1,12 @@
+# Design
+Het gehele design is overgenomen van de orginele Game Buddy vanuit Muhammets individuele project.
+
+De Game Buddy app is voor gamers gemaakt, de bedoeling is dat we gamers aantrekken tot gebruik van deze applicatie. Er is daarom gekozen voor een donkere achtergrond met accentkleuren. De Styling is voor de rest minimalistische en er zullen iconen gebruik worden om de meeste dingen aan te geven. 
+
+Als team hebben we de gehele style overgenomen van de orginele Game Buddy, we hebben echter enkele aanpassingen gedaan.
+
 # Kleurgebruik
-Voor mijn app Game Buddy, heb ik eerst een kleurpallet gemaakt. Ik heb als achtergrond kleur een donkergrijze kleur gebruikt. Ik gebruik donkergeel als hoofdkleur. De andere kleuren als accent kleuren. Hieronder staan de kleuren in mijn CSS, in de Root.
+De Game Buddy applicatie maakt gebruik van een bepaalde kleuren pallet die past bij de doelgroep. De achtergrond is donkergrijs van kleur en de hoofdkleur donkelgeel. Daarnaast zijn er nog een aantal accent kleuren die hieronder vermeld zijn, die ook in de CSS vermeld zijn onder de root.
 ```javascript
 :root{
     --wit: #ffff;
@@ -11,11 +18,13 @@ Voor mijn app Game Buddy, heb ik eerst een kleurpallet gemaakt. Ik heb als achte
 }
 ```
 
-# Fonts
-Voor mijn feature heb ik twee fonts gebruikt van Google Fonts. Ik heb de font Kanit en Ubunutu gebruikt. Ik vind de fonten mooi staan en het past bij het concept 'gamen' vind ik. Het ziet er ook modern uit.
+# Lettertyp
+In de Game Buddy applicatie zijn twee lettertypes toegepast van het platform Google Fonts. Namelijk het lettertype: Kanit en Ubuntu. Deze twee zijn gekozen omdat ze goed bij het concept en de doelgroep passen, namelijk gamen en gamers. Daarnaast geven ze een moderne look aan de applicatie.
 
 # Iconen
-Voor de iconen die ik bij mijn feature heb gebruikt zijn de iconen van Font Awesome.
+Binnen in de applicatie zullen vooral iconen gebruikt worden om bepaalde elementen aan te tonen, zoals profiel en verwijderen. De iconen die gebruikt zijn voor Game Buddy zijn afkomstig van Font Awesome, die het mogelijk maakt om de iconen in te laden.
 
 # Mobiel design
-Mijn feature heb ik alleen gemaakt voor op een mobiele weergave. De div met id app heeft een CSS propertie `max-width: 600px;`. De body heb ik een lichtgrijze achtergrond kleur gegeven, dus als je op een desktop mijn app bekijkt dan is het maar maximaal 600 pixels breed en alles wat buiten de app valt heeft de lichtgrijze achtergrond.
+Er is gekozen om de applicatie alleen voor mobile te ontwikkelen, dit omdat het voor alle gamers van elk platform toegankelijk moet zijn. Dus niet alleen maar voor pc gebruikers die op een browser kunnen navigeren, ook voor gamers die gebruik maken van een console.
+
+Omdat het concept voor de applicatie wel ontwikkeld wordt op de browser is er een CSS propertie meegegeven van `max-width: 600px;`. Vervolgens heeft de body een lichtgrijze achtergrond gekregen, zodat dit te onderscheiden is met de daadwerkelijke applicatie.
