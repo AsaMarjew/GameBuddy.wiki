@@ -2,8 +2,9 @@
 * [Concept](https://github.com/AsaMarjew/GameBuddy/wiki/Concept)
 * [Requirements](https://github.com/AsaMarjew/GameBuddy/wiki/Requirements-list)
 * [Features](https://github.com/AsaMarjew/GameBuddy/wiki/Features)
-* [Interface]()
+* [Interface](https://github.com/AsaMarjew/GameBuddy/wiki/Interface)
 * [Design & Styling](https://github.com/AsaMarjew/GameBuddy/wiki/Design-&-Styling)
+* [Progressive Enhancement](https://github.com/AsaMarjew/GameBuddy/wiki/Progressive-Enhancement)
 
 # Topics
 * [API-Renderen](https://github.com/AsaMarjew/GameBuddy/wiki/Topic:-API-Renderen)
