@@ -1,10 +1,14 @@
 # Feature aanmelden
-
+_Auteur: Kiara Broekhuizen_
+Wij hebben ervoor gekozen dat wanneer een gebruiker geen account heeft, er meerdere restricties opgelegd worden. Zo kan je bijvoorbeeld niet andere gebruikers en hun oproep zien. 
+Wanneer een gebruiker ervoor kiest om zich aan te melden, moet deze het aanmeldformulier invullen. De gebruiker kan dan aangeven welke console hij/zij bezit en vier spelletjes. Ook kan je een profielfoto uploaden. We hebben ervoor gekozen om ook  een telefoonnummer te vragen zodat andere gebruikers dit zien en zij elkaar ook kunnen benaderen buiten de app om.
 
 ### Progressive enhancement
 
 # Feature inloggen
 _Auteur: Kiara Broekhuizen_
+
+Door gebruik te maken van Express-session hebben wij een login systeem kunnen bouwen. Wanneer een gebruiker een account heeft aangemaakt, worden de gegevens opgeslagen in de database (mongo-db). Deze gegevens worden opgevraagd en gecheckt als de gebruiker wil inloggen. Niet worden alleen het e-mailadres en het wachtwoord gecheckt maar er wordt ook een sessionId aan gekoppeld. Hiermee kan je bepaalde restricties opleggen of juist meer toegang geven tot de applicatie. 
 
 
 ### Progressive enhancement
