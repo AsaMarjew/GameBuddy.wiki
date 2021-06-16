@@ -27,3 +27,5 @@ Met filteren worden gebruikers gefilterd op de console soort. Gebruikers melden 
 
 # Feature Favorieten
 _Auteur: Philip van Egmond_
+
+Op de ontdek pagina staan alle profielen. Elk profiel heeft een favorieten knop die dat profiel toevoegt aan de favorieten van ingelogde gebruiker. We gebruiken de email als unieke key omdat bij het aanmelden gecheckt wordt of een email al in de database staat en dus maar één keer er in kan. De favorieten knop post via een form de email van het profiel de favorieten array in de database in. Op de favorieten pagina wordt deze favorieten array van de ingelogde gebruiker uitgelezen en worden de profielen van de opgeslagen emails op de pagina geladen. Op de favorieten pagina hebben de profielen geen like- maar unlike knop. Deze knop haalt de desbetreffende email weer uit je favorieten array. De ontdekken pagina checkt voor het laden wie er in je favorieten staan zodat deze profielen niet opnieuw tegenkomt. 
