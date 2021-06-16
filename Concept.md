@@ -1,3 +1,5 @@
+![Game Buddy](https://user-images.githubusercontent.com/34505894/117519819-99384b00-afa5-11eb-975a-19932dbe1c1b.png)
+
 # Game Buddy
 Het concept Game Buddy is ontworpen door Muhammet Kömür. Binnen dit concept komen gamers bij elkaar om contact te zoeken, de applicatie maakt deze ontmoeting mogelijk. 
 
