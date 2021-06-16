@@ -6,6 +6,7 @@ De Game Buddy app is voor gamers gemaakt, de bedoeling is dat we gamers aantrekk
 Als team hebben we de gehele style overgenomen van de orginele Game Buddy, we hebben echter enkele aanpassingen gedaan.
 
 # Kleurgebruik
+![Kleurgebruik](https://camo.githubusercontent.com/7052fa8f6e694226be3b9bf084a9ecdcd5ae9e190a8368125f971dbc1d2a53e7/68747470733a2f2f692e706f7374696d672e63632f56736e74466848682f6b6c65757270616c6c65742e706e67)
 De Game Buddy applicatie maakt gebruik van een bepaalde kleuren pallet die past bij de doelgroep. De achtergrond is donkergrijs van kleur en de hoofdkleur donkelgeel. Daarnaast zijn er nog een aantal accent kleuren die hieronder vermeld zijn, die ook in de CSS vermeld zijn onder de root.
 ```javascript
 :root{
