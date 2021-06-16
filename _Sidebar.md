@@ -4,6 +4,7 @@
 * [Features](https://github.com/AsaMarjew/GameBuddy/wiki/Features)
 * [Interface](https://github.com/AsaMarjew/GameBuddy/wiki/Interface)
 * [Design & Styling](https://github.com/AsaMarjew/GameBuddy/wiki/Design-&-Styling)
+* [Wireflow](https://github.com/AsaMarjew/GameBuddy/wiki/wireflow)
 * [Progressive Enhancement](https://github.com/AsaMarjew/GameBuddy/wiki/Progressive-Enhancement)
 
 # Topics
