@@ -1,1 +1,1 @@
-<img src="https://i.ibb.co/SXnJwM0/wireflow.png" alt="Wireflow"/>
+<img src="https://oege.ie.hva.nl/~komurm/afbeeldingen/wireflow.png" alt="Wireflow"/>
