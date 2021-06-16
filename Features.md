@@ -1,5 +1,6 @@
 # Feature aanmelden
-_Auteur: Kiara Broekhuizen_
+_Auteur: Kiara Broekhuizen_   
+
 Wij hebben ervoor gekozen dat wanneer een gebruiker geen account heeft, er meerdere restricties opgelegd worden. Zo kan je bijvoorbeeld niet andere gebruikers en hun oproep zien. 
 Wanneer een gebruiker ervoor kiest om zich aan te melden, moet deze het aanmeldformulier invullen. De gebruiker kan dan aangeven welke console hij/zij bezit en vier spelletjes. Ook kan je een profielfoto uploaden. We hebben ervoor gekozen om ook  een telefoonnummer te vragen zodat andere gebruikers dit zien en zij elkaar ook kunnen benaderen buiten de app om.
 
