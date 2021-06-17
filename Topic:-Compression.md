@@ -77,12 +77,12 @@ function compress() {
   };
 }
 ```
-Omdat er een javascript bestand nodig is moet er een fallback zijn voor de mensen die javascript niet aanhebben staan, anders kan je geen image uploaden. De standaard enctype van de form is multipart/data-form, dit is wat Multer gebruikt en wanneer het js bestand deze niet aanpast zal multer dus de geselecteerde image uploaden. Je krijgt dan geen compressie voor deze afbeelding maar dat is geen groot probleem omdat er niet veel mensen zijn die js uit hebben staan. De serverside functie die de post request ontvangt checkt eerst of de waarde die javascript meestuurt bestaat. Als het bestaat gebruikt het het resultaat van de compressie om als img de database in te sturen en als het niet bestaat stuurt het de multer upload. 
+Omdat er een javascript bestand nodig is moet er een fallback zijn voor de mensen die javascript niet aan hebben staan, anders kan je geen image uploaden. De standaard enctype van de form is multipart/data-form, dit is wat Multer gebruikt en wanneer het js bestand deze niet aanpast zal multer dus de geselecteerde image uploaden. Je krijgt dan geen compressie voor deze afbeelding maar dat is geen groot probleem omdat er niet veel mensen zijn die js uit hebben staan. De serverside functie die de post request ontvangt checkt eerst of de waarde die javascript meestuurt bestaat. Als het bestaat gebruikt het het resultaat van de compressie om als img de database in te sturen en als het niet bestaat stuurt het de multer upload. 
 
 ## Minification
 Minification is vergelijkbaar met compressie, maar niet helemaal hetzelfde omdat bij minification geen extra stap, zoals decompression, nodig is om hetzelfde resultaat als de originele versie te krijgen. Minification is het verwijderen van alle onnodige karakters in code zonder de functionaliteit te veranderen. Dit zijn dingen als whitespaces, new lines en comments, maar ook code herschrijven in shorthand. Met minification is de bestandsgrootte van de code kleiner, waardoor gebruikers het sneller kunnen laden in hun browser.
 
-Ik ben hier niet aan toe gekomen omdat ik enorm veel tijd in compression heb gestopt. 
+Ik heb minification niet op het project toegepast omdat ik enorm veel tijd kwijt was aan compression. 
 
 ## Bronnen
 - Minification (programming). (2021, 7 mei). In Wikipedia. https://en.wikipedia.org/wiki/Minification_(programming)
