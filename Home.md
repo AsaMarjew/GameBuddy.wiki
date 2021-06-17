@@ -8,4 +8,4 @@ Aan de rechterkant is een navigatie menu zichtbaar. Lees bijvoorbeeld de [concep
 
 Veel lees plezier!
 
-Onze applicatie staat live op Heroku: https://young-bayou-40433.herokuapp.com/inloggen
+Onze applicatie staat live op Heroku: https://young-bayou-40433.herokuapp.com/
