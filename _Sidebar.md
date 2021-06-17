@@ -8,7 +8,7 @@
 
 # Topics
 * [API-Renderen](https://github.com/AsaMarjew/GameBuddy/wiki/Topic:-API-Renderen)
-* [Compression en Minification](https://github.com/AsaMarjew/GameBuddy/wiki/Topic:-Compression-en-Minification)
+* [Compression en Minification](https://github.com/AsaMarjew/GameBuddy/wiki/Topic:-Compression)
 * [NodeMailer](https://github.com/AsaMarjew/GameBuddy/wiki/Topic:-NodeMailer)
 * [Sessions](https://github.com/AsaMarjew/GameBuddy/wiki/Topic:-Sessions)
 
