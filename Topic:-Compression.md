@@ -36,8 +36,48 @@ Met stap 6 wordt deze nieuwe string van getallen op een efficiëntere manier ges
 In stap 7 wordt Huffman Coding toegepast, dit is een manier van getallen in bits opschrijven waar vaker voorkomende getallen in minder bits worden opgeschreven dan hun originele notatie en minder voorkomende getallen in meer bits, waardoor je over een enorme string zichtbaar efficiënter opslaat.
 
 ## Uitvoering
-Wanneer je bij het aanmelden een foto upload activeert de compress functie doormiddel van een onchange op de file input. Het eerste wat het doet is de enctype van de form aanpassen zodat Multer de image upload niet overneemt en we dat zelf kunnen regelen. Vervolgens lezen we deze image in als datastring.  
+Wanneer je bij het aanmelden een foto upload activeert de compress functie doormiddel van een onchange op de file input. Het eerste wat het doet is de enctype van de form aanpassen zodat Multer de image upload niet overneemt en we dat zelf kunnen regelen. Vervolgens lezen we deze image in als datastring. Wanneer de string geladen is maken we een nieuw img element aan die we deze data string als src geven zodat we een html kopie van de foto hebben. Hierna maken we een canvas element aan die we schalen tot een breedte van 150px. Dit canvas element vullen we met de img die we net hebben aangemaakt. Als laatst halen we de content van de canvas op als jpeg image data string met een compressie sterkte van 1 en gebruiken dit als upload naar de server.   
 
+```javascript
+function compress() {
+  const file = document.querySelector('#comp').files[0];
+  if (!file) return;
+
+  // als js beschikbaar is verander de form enctype zodat multer niet activeert
+  const form = document.querySelector('form');
+  form.setAttribute('enctype', 'application/x-www-form-urlencoded');
+
+  // leest de image in als string
+  const reader = new FileReader();
+  reader.readAsDataURL(file);
+
+  // activeert wanneer de data URL is ingelezen
+  reader.onload = event => {
+    // maak een nieuwe img element met de ulr encoded data van de image als src
+    const imgEl = document.createElement('img');
+    imgEl.src = event.target.result;
+
+    imgEl.onload = e => {
+      // maak een canvas met met een width van 150 en hoogte vanuit aspect ratio van de image berekend
+      const canvas = document.createElement('canvas');
+      const maxWidth = 150;
+      const scaleSize = maxWidth / e.target.width;
+      canvas.width = maxWidth;
+      canvas.height = e.target.height * scaleSize;
+
+      // geef aan dat de canvas 2D is en teken de image hierin
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(e.target, 0, 0, canvas.width, canvas.height);
+
+      // converteer de content van het canvas naar image url met bestandstype jpeg en een compressie kwaliteit van 1
+      const srcEncoded = ctx.canvas.toDataURL('image/jpeg', 1);
+      const imgOutput = document.getElementById('imgOutput');
+      imgOutput.value = srcEncoded;
+    };
+  };
+}
+```
+Omdat er een javascript bestand nodig is moet er een fallback zijn voor de mensen die javascript niet aanhebben staan, anders kan je geen image uploaden. De standaard enctype van de form is multipart/data-form, dit is wat Multer gebruikt en wanneer het js bestand deze niet aanpast zal multer dus de geselecteerde image uploaden. Je krijgt dan geen compressie voor deze afbeelding maar dat is geen groot probleem omdat er niet veel mensen zijn die js uit hebben staan. De serverside functie die de post request ontvangt checkt eerst of de waarde die javascript meestuurt bestaat. Als het bestaat gebruikt het het resultaat van de compressie om als img de database in te sturen en als het niet bestaat stuurt het de multer upload. 
 
 ## Minification
 Minification is vergelijkbaar met compressie, maar niet helemaal hetzelfde omdat bij minification geen extra stap, zoals decompression, nodig is om hetzelfde resultaat als de originele versie te krijgen. Minification is het verwijderen van alle onnodige karakters in code zonder de functionaliteit te veranderen. Dit zijn dingen als whitespaces, new lines en comments, maar ook code herschrijven in shorthand. Met minification is de bestandsgrootte van de code kleiner, waardoor gebruikers het sneller kunnen laden in hun browser.
